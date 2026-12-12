@@ -1,225 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
   <meta charset="UTF-8">
-  <title>I Love You</title>
-  <style>
-    body {
-      margin: 0;
-      background-color: black;
-      overflow: hidden;
-      font-family: 'Arial', sans-serif;
-    }
-
-    canvas {
-      display: block;
-    }
-
-    h1 {
-      position: absolute;
-      bottom: 50px;
-      width: 100%;
-      text-align: center;
-      color: #ff4d4d;
-      font-size: 48px;
-      animation: glow 2s infinite alternate;
-    }
-
-    @keyframes glow {
-      from { text-shadow: 0 0 10px red; }
-      to { text-shadow: 0 0 30px red, 0 0 60px pink; }
-    }
-
-    button {
-      position: absolute;
-      top: 20px;
-      background: #ff4d4d;
-      border: none;
-      color: white;
-      padding: 10px 20px;
-      font-size: 14px;
-      border-radius: 10px;
-      cursor: pointer;
-      transition: background 0.3s;
-      z-index: 10;
-    }
-
-    button:hover {
-      background: #ff1a1a;
-    }
-
-    #toggleMusic { right: 20px; }
-    #showMessage { left: 20px; }
-    #shareBtn { top: 70px; left: 20px; }
-
-    #secretMessage {
-      position: absolute;
-      top: 40%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      background: rgba(255, 0, 100, 0.9);
-      padding: 30px;
-      border-radius: 15px;
-      color: white;
-      font-size: 24px;
-      display: none;
-      z-index: 20;
-      animation: fadeIn 1s ease-in-out;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translate(-50%, -60%); }
-      to { opacity: 1; transform: translate(-50%, -50%); }
-    }
-
-    .emoji {
-      position: absolute;
-      top: -50px;
-      font-size: 24px;
-      animation: fall 5s linear infinite;
-    }
-
-    @keyframes fall {
-      0% { transform: translateY(0); }
-      100% { transform: translateY(100vh); opacity: 0; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff3f5">
+  <title>Historia Jonë ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grain"></div>
+  <nav class="nav">
+    <a class="brand" href="#home">H<span>♡</span></a>
+    <div class="nav-links">
+      <a href="#fillimi">Fillimi</a>
+      <a href="#ne">Ne të dy</a>
+      <a href="#letra">Letra jote</a>
+    </div>
+    <button class="music-btn" id="heartBtn" aria-label="Dërgo zemra">♡</button>
+  </nav>
 
-<canvas id="canvas"></canvas>
-<h1>I Love You!</h1>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> NJË HISTORI E VOGËL, NJË NDJENJË E MADHE <span></span></p>
+        <h1>Historia <em>jonë</em></h1>
+        <p class="hero-sub">Nga dy shokë klase… në dy njerëz që kanë një arsye më shumë për të buzëqeshur. ♡</p>
+        <a class="primary-btn" href="#fillimi">Hap historinë tonë <span>↓</span></a>
+        <div class="hero-note">Për ty, me gjithë zemër</div>
+      </div>
+      <div class="floating-heart h1">♡</div><div class="floating-heart h2">♥</div>
+      <div class="scroll-cue">SCROLLO NGADALË <span>↓</span></div>
+    </section>
 
-<!-- Butonat -->
-<button id="showMessage">💌 Për Ty</button>
-<!-- Mesazhi Sekret -->
-<div id="secretMessage">Mke ndryshu jeten klea te dua shum 🥹🫀</div>
+    <section class="story-section" id="fillimi">
+      <div class="section-heading">
+        <p class="eyebrow">KAPITULLI I PARË</p>
+        <h2>Gjithçka nisi <em>në shtator…</em></h2>
+        <p class="section-intro">Ndonjëherë gjërat më të bukura fillojnë krejt natyrshëm, pa e kuptuar fare se ku do të të çojnë.</p>
+      </div>
+      <div class="story-grid">
+        <div class="photo-frame friendship-photo">
+          <img src="assets/shoqeria.jpeg" alt="Fotoja jonë nga koha kur ishim shokë klase">
+          <span class="photo-label">Në fillim, shokë klase ♡</span>
+        </div>
+        <div class="story-copy">
+          <div class="date-pill"><span>✦</span> SHTATOR</div>
+          <h3>Nga një përshëndetje te një histori e veçantë</h3>
+          <p>U njohëm si shokë klase në shtator. Në fillim ishim thjesht dy njerëz që ndanin të njëjtën klasë, bisedat e përditshme dhe momentet e zakonshme të shkollës.</p>
+          <p>Por, pa e kuptuar, ti fillove të bëheshe pjesë e ditëve të mia në një mënyrë ndryshe. Bisedat me ty u kthyen në ato momente që mezi i prisja, ndërsa prania jote filloi të kishte një rëndësi të veçantë për mua.</p>
+          <p>Nuk e di saktësisht kur ndryshoi gjithçka. Di vetëm që, pak nga pak, fillova të të shihja jo thjesht si një shoqe klase, por si dikë që doja ta kisha më afër.</p>
+          <div class="handwritten">Dhe kështu, pa planifikuar asgjë, filloi diçka e bukur…</div>
+        </div>
+      </div>
+    </section>
 
-<script>
-  const canvas = document.getElementById('canvas');
-  const ctx = canvas.getContext('2d');
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
+    <section class="quote-band">
+      <span class="quote-mark">“</span>
+      <p>Disa njerëz hyjnë në jetën tonë krejt rastësisht, por shumë shpejt bëhen pjesë e ditëve që nuk duam t'i harrojmë.</p>
+      <span class="quote-heart">♡</span>
+    </section>
 
-  let mouse = {
-    x: canvas.width / 2,
-    y: canvas.height / 2
-  };
+    <section class="couple-section" id="ne">
+      <div class="section-heading">
+        <p class="eyebrow">KAPITULLI I DYTË</p>
+        <h2>Pastaj u bëmë <em>ne.</em></h2>
+        <p class="section-intro">Erdhi momenti kur vendosa të mos e mbaja më vetëm për vete atë që ndieja.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-text">
+            <span class="date-pill">MOMENTI QË NDRYSHOI GJITHÇKA</span>
+            <h3>Ta shpreha atë që ndieja</h3>
+            <p>Një ditë mora guximin të të tregoja pëlqimin që kisha për ty. Ndoshta nuk ishte e lehtë t'i gjeja fjalët e duhura, por e dija që doja të isha i sinqertë me ty. Doja ta dije se për mua ishe bërë më shumë se një shoqe klase.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot">21</div>
+          <div class="timeline-text">
+            <span class="date-pill">DATA JONË</span>
+            <h3>21 — dita kur filluam lidhjen tonë</h3>
+            <p>Dhe pastaj erdhi data 21. Dita kur vendosëm t'i jepnim një mundësi kësaj ndjenje dhe të fillonim historinë tonë bashkë. Që nga ai moment, nuk ishim më vetëm dy shokë klase. U bëmë ne të dy, me kujtime për të krijuar, të qeshura për të ndarë dhe shumë momente të bukura që na presin.</p>
+          </div>
+        </article>
+      </div>
 
-  const heartShape = () => {
-    let points = [];
-    for (let t = 0; t < Math.PI * 2; t += 0.1) {
-      let x = 16 * Math.pow(Math.sin(t), 3);
-      let y = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
-      points.push({x: x, y: y});
-    }
-    return points;
-  };
+      <div class="couple-gallery">
+        <figure class="gallery-card gallery-wide">
+          <img src="assets/momente.jpeg" alt="Kujtime tona së bashku, në bardh e zi">
+          <figcaption><span>01 / MOMENTE</span> Një nga kujtimet tona të preferuara</figcaption>
+        </figure>
+        <figure class="gallery-card gallery-tall">
+          <img src="assets/bashke.jpeg" alt="Ne të dy së bashku në një udhëtim">
+          <figcaption><span>02 / NE TË DY</span> Një foto, një kujtim, një arsye për të buzëqeshur</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note">Dhe kjo është vetëm fillimi i albumit tonë… ♡</p>
+    </section>
 
-  const heart = heartShape();
-  const particles = [];
+    <section class="little-things">
+      <div class="little-inner">
+        <p class="eyebrow">GJËRAT QË KANË RËNDËSI</p>
+        <h2>Nuk duhen momente perfekte,<br><em>mjafton të jemi bashkë.</em></h2>
+        <div class="little-grid">
+          <div><span>♡</span><h3>Bisedat tona</h3><p>Edhe ato më të thjeshtat bëhen të veçanta kur janë me ty.</p></div>
+          <div><span>✧</span><h3>Të qeshurat</h3><p>Sepse një ditë e zakonshme bëhet më e bukur kur ndajmë një buzëqeshje.</p></div>
+          <div><span>∞</span><h3>Kujtimet</h3><p>Çdo foto dhe çdo moment është një copëz e historisë sonë.</p></div>
+        </div>
+      </div>
+    </section>
 
-  for (let i = 0; i < 1000; i++) {
-    let p = heart[Math.floor(Math.random() * heart.length)];
-    particles.push({
-      x: canvas.width / 2 + p.x * 15,
-      y: canvas.height / 2 + p.y * 15,
-      size: Math.random() * 2 + 1,
-      baseX: canvas.width / 2 + p.x * 15,
-      baseY: canvas.height / 2 + p.y * 15
-    });
-  }
+    <section class="letter-section" id="letra">
+      <div class="letter-wrap">
+        <div class="letter-top"><span>ME DASHURI</span><span>♡</span></div>
+        <p class="eyebrow">KAPITULLI I FUNDIT… PËR MOMENTIN</p>
+        <h2>Një letër <em>për ty.</em></h2>
+        <div class="letter-paper">
+          <div class="paper-flower">✿</div>
+          <p class="letter-dear">E dashura ime,</p>
+          <p>Nuk e di nëse kjo faqe do të arrijë të tregojë gjithçka që kam në zemër, por doja të krijoja diçka që të të kujtojë sa e veçantë je për mua.</p>
+          <p>Kur u njohëm në shtator, nuk e imagjinoja se një shoqëri klase do të kthehej në një histori kaq të bukur. Në fillim ishe thjesht një person me të cilin ndaja ditët e shkollës, por me kalimin e kohës u bëre dikush që më mungon kur nuk e kam pranë dhe që ma zbukuron ditën edhe me gjërat më të vogla.</p>
+          <p>Kur vendosa të të shprehja pëlqimin tim, e bëra sepse nuk doja ta mbaja më të fshehur atë që ndieja. Dhe data 21 do të mbetet gjithmonë një datë e veçantë për mua, sepse atë ditë filloi një kapitull i ri për ne.</p>
+          <p>Dua të të falënderoj për çdo buzëqeshje, për çdo bisedë, për çdo moment që kemi kaluar bashkë dhe për mënyrën si je. Nuk pres që çdo ditë të jetë perfekte. Dua vetëm që të vazhdojmë të jemi të sinqertë me njëri-tjetrin, të kujdesemi për njëri-tjetrin dhe të krijojmë kujtime që një ditë do t'i kujtojmë me buzëqeshje.</p>
+          <p>Shpresoj që kjo të jetë vetëm faqja e parë e shumë kapitujve tanë. Dua të kemi plot fotografi të tjera, plot histori për të treguar dhe plot arsye për të thënë: “A të kujtohet kur…?”</p>
+          <p class="letter-love">Të dua shumë. Më shumë sesa mund ta shpjegojnë këto fjalë. ♡</p>
+          <p class="signature">Me gjithë dashurinë time,<br><span>i yti ♡</span></p>
+        </div>
+        <p class="letter-footer">Kjo letër është vetëm për ty. Ruaje si një kujtim të vogël të nesh. ♡</p>
+      </div>
+    </section>
 
-  function animate() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    for (let i = 0; i < particles.length; i++) {
-      let dx = mouse.x - particles[i].x;
-      let dy = mouse.y - particles[i].y;
-      let distance = Math.sqrt(dx * dx + dy * dy);
-      let force = Math.min(150 / distance, 6);
+    <footer>
+      <div class="footer-heart">♡</div>
+      <p>Një histori që nisi në shtator dhe vazhdon të shkruhet çdo ditë.</p>
+      <strong>Unë & Ti</strong>
+      <small>MADE WITH LOVE · 21</small>
+    </footer>
+  </main>
 
-      let angle = Math.atan2(dy, dx);
-
-      particles[i].x -= Math.cos(angle) * force * 0.2;
-      particles[i].y -= Math.sin(angle) * force * 0.2;
-
-      particles[i].x += (particles[i].baseX - particles[i].x) * 0.03;
-      particles[i].y += (particles[i].baseY - particles[i].y) * 0.03;
-
-      ctx.beginPath();
-      ctx.arc(particles[i].x, particles[i].y, particles[i].size, 0, Math.PI * 2);
-      ctx.fillStyle = 'red';
-      ctx.fill();
-    }
-    requestAnimationFrame(animate);
-  }
-
-  animate();
-
-  window.addEventListener('resize', () => {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-  });
-
-  window.addEventListener('mousemove', (e) => {
-    mouse.x = e.x;
-    mouse.y = e.y;
-  });
-
-  // Muzika
-  const music = document.getElementById("bgMusic");
-  const btn = document.getElementById("toggleMusic");
-  let playing = true;
-
-  music.volume = 0.4;
-  music.play();
-
-  btn.addEventListener("click", () => {
-    if (playing) {
-      music.pause();
-      btn.textContent = "🔈 Luaj Muzikën";
-    } else {
-      music.play();
-      btn.textContent = "🔊 Ndalo Muzikën";
-    }
-    playing = !playing;
-  });
-
-  // Mesazhi Sekret
-  const msgBtn = document.getElementById("showMessage");
-  const secret = document.getElementById("secretMessage");
-
-  msgBtn.addEventListener("click", () => {
-    secret.style.display = "block";
-    setTimeout(() => {
-      secret.style.display = "none";
-    }, 4000);
-  });
-
-  // Ndaj ne WhatsApp
-  const shareBtn = document.getElementById("shareBtn");
-  shareBtn.addEventListener("click", () => {
-    const url = encodeURIComponent(window.location.href);
-    const text = encodeURIComponent("Shiko këtë faqe që krijova për ty ❤️: ");
-    window.open(`https://wa.me/?text=${text}${url}`, '_blank');
-  });
-
-  // Emoji dashurie
-  function createEmoji() {
-    const emoji = document.createElement('div');
-    emoji.classList.add('emoji');
-    emoji.innerText = "💖";
-    emoji.style.left = Math.random() * window.innerWidth + "px";
-    emoji.style.animationDuration = (Math.random() * 3 + 3) + "s";
-    document.body.appendChild(emoji);
-
-    setTimeout(() => {
-      emoji.remove();
-    }, 6000);
-  }
-
-  setInterval(createEmoji, 500);
-</script>
-
+  <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+  <button class="back-top" id="backTop" aria-label="Kthehu lart">↑</button>
+  <script src="script.js"></script>
 </body>
 </html>
