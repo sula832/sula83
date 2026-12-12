@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+
+<html lang="sq">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Historia Jonë ❤️</title>
+
+<style>
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    font-family: 'Georgia', serif;
+
+    background: #fff5f7;
+
+    color: #51343e;
+
+    overflow-x: hidden;
+
+}
+
+header {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: linear-gradient(135deg, #ffdce5, #fff0f3, #f8cbd8);
+
+}
+
+header h1 {
+
+    font-size: clamp(2.5rem, 8vw, 5rem);
+
+    margin-bottom: 20px;
+
+    color: #a83259;
+
+}
+
+header p {
+
+    font-size: 1.2rem;
+
+    max-width: 600px;
+
+    line-height: 1.7;
+
+}
+
+.heart {
+
+    font-size: 55px;
+
+    margin-bottom: 20px;
+
+    animation: pulse 1.5s infinite;
+
+}
+
+@keyframes pulse {
+
+    50% { transform: scale(1.2); }
+
+}
+
+.scroll {
+
+    margin-top: 40px;
+
+    color: #a83259;
+
+    font-size: 15px;
+
+}
+
+section {
+
+    padding: 80px 20px;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+}
+
+.section-title {
+
+    text-align: center;
+
+    font-size: 2.3rem;
+
+    color: #a83259;
+
+    margin-bottom: 20px;
+
+}
+
+.subtitle {
+
+    text-align: center;
+
+    line-height: 1.8;
+
+    margin-bottom: 40px;
+
+}
+
+.timeline {
+
+    border-left: 3px solid #e8a1b7;
+
+    margin: 40px auto;
+
+    max-width: 700px;
+
+    padding-left: 25px;
+
+}
+
+.event {
+
+    background: white;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px #d99aab30;
+
+}
+
+.event h3 {
+
+    color: #a83259;
+
+    margin-bottom: 12px;
+
+}
+
+.event p {
+
+    line-height: 1.8;
+
+}
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 40px;
+
+}
+
+.photo {
+
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px #d99aab35;
+
+    transition: transform .3s;
+
+}
+
+.photo:hover {
+
+    transform: translateY(-7px);
+
+}
+
+.photo img {
+
+    width: 100%;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+}
+
+.photo p {
+
+    text-align: center;
+
+    padding: 15px 5px 5px;
+
+    color: #a83259;
+
+    font-size: 17px;
+
+}
+
+.letter {
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    max-width: 750px;
+
+    margin: 35px auto;
+
+    line-height: 2;
+
+    box-shadow: 0 8px 30px #d99aab35;
+
+    font-size: 17px;
+
+}
+
+footer {
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background: #f8d6e0;
+
+    color: #913653;
+
+}
+
+footer h2 {
+
+    margin-bottom: 15px;
+
+}
+
+.floating-heart {
+
+    position: fixed;
+
+    bottom: -30px;
+
+    font-size: 20px;
+
+    animation: floatUp 6s linear forwards;
+
+    pointer-events: none;
+
+    z-index: 10;
+
+}
+
+@keyframes floatUp {
+
+    to {
+
+        transform: translateY(-110vh) rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    section {
+
+        padding: 60px 18px;
+
+    }
+
+    .section-title {
+
+        font-size: 1.9rem;
+
+    }
+
+    .letter {
+
+        padding: 23px;
+
+        font-size: 16px;
+
+    }
+
+    .photo img {
+
+        height: 300px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="heart">❤️</div>
+
+    <h1>Historia Jonë</h1>
+
+    <p>
+
+        Çdo histori e bukur fillon në një mënyrë të veçantë.
+
+        Kjo është historia jonë, e mbushur me kujtime,
+
+        buzëqeshje dhe momente që nuk do t'i harroj kurrë.
+
+    </p>
+
+    <div class="scroll">↓ Zbrit poshtë për të parë historinë tonë ↓</div>
+
+</header>
+
+<section>
+
+    <h2 class="section-title">Si filloi gjithçka</h2>
+
+    <p class="subtitle">
+
+        Ndonjëherë njerëzit më të veçantë në jetën tonë
+
+        fillojnë si njerëz krejt të zakonshëm.
+
+        Por me kalimin e kohës bëhen gjithçka.
+
+    </p>
+
+    <div class="timeline">
+
+        <div class="event">
+
+            <h3>❤️ Shoqëria – Shokë klase</h3>
+
+            <p>
+
+                Gjithçka nisi me shoqërinë tonë.
+
+                Ishim thjesht shokë klase, pa e ditur
+
+                se një ditë do të kishim një histori kaq të veçantë.
+
+            </p>
+
+        </div>
+
+        <div class="event">
+
+            <h3>✨ Ekskursioni</h3>
+
+            <p>
+
+                Një nga kujtimet që do të mbetet gjithmonë
+
+                i veçantë për mua. Një moment që e bëri
+
+                historinë tonë edhe më të bukur.
+
+            </p>
+
+        </div>
+
+        <div class="event">
+
+            <h3>💗 Diçka më shumë</h3>
+
+            <p>
+
+                Dalëngadalë, shoqëria jonë u kthye në diçka
+
+                më të veçantë. Filluan ndjenjat dhe gjithçka
+
+                mori një kuptim tjetër.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">Kujtimet tona 📸</h2>
+
+    <p class="subtitle">
+
+        Disa fotografi që tregojnë pjesë të historisë sonë.
+
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo">
+
+            <img
+
+                src="https://sula832.github.io/sula83/WhatsApp%20Image%202026-12-12%20at%2020.13.03.jpeg"
+
+                alt="Shoqëria jonë">
+
+            <p>Shoqëria – Shokë klase ❤️</p>
+
+        </div>
+
+        <div class="photo">
+
+            <img
+
+                src="https://sula832.github.io/sula83/WhatsApp%20Image%202026-12-12%20at%2020.13.03%20(2).jpeg"
+
+                alt="Ekskursioni">
+
+            <p>Ekskursioni ✨</p>
+
+        </div>
+
+        <div class="photo">
+
+            <img
+
+                src="https://sula832.github.io/sula83/WhatsApp%20Image%202026-12-12%20at%2020.13.03%20(1).jpeg"
+
+                alt="Një kujtim i veçantë">
+
+            <p>Ne të dy 💗</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2 class="section-title">Një letër për ty 💌</h2>
+
+    <div class="letter">
+
+        Nuk e di nëse fjalët mund ta përshkruajnë
+
+        plotësisht atë që ndiej, por dua të dish se
+
+        je bërë një person shumë i veçantë për mua.
+
+        <br><br>
+
+        Më pëlqen çdo kujtim që kemi krijuar bashkë,
+
+        çdo buzëqeshje dhe çdo moment që kemi kaluar.
+
+        Nuk dua të harroj asnjë prej tyre.
+
+        <br><br>
+
+        Shpresoj që të kemi edhe shumë kujtime të tjera,
+
+        shumë arsye për të buzëqeshur dhe shumë momente
+
+        të bukura për të ndarë bashkë.
+
+        <br><br>
+
+        <strong>Faleminderit që je pjesë e historisë sime. ❤️</strong>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h2>Historia jonë vazhdon... ❤️</h2>
+
+    <p>Me shumë dashuri, për një person të veçantë.</p>
+
+    <p style="margin-top:20px;">©️ 2026</p>
+
+</footer>
+
+<script>
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    heart.style.fontSize = (12 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    }, 8000);
+
+}
+
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+
+</html>
